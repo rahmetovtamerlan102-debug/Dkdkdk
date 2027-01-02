@@ -1,0 +1,95 @@
+# ─── секреты ───
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# ─── Telethon sessions ───
+*.session
+*.session-journal
+sessions/
+session_strings.txt
+
+# ─── БД и логи ───
+bot_database.db
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# ─── AI кэш ───
+ai_cache.json
+ai_cache.json.tmp
+ai_cache*.json
+
+# ─── Прокси ───
+proxies.txt
+proxy_list.txt
+output/
+
+# ─── Медиа/баннеры ───
+баннер-фото.jpg
+banner.jpg
+banner.png
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+*.mov
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.whl
+
+# ─── Виртуальные окружения ───
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ─── Тесты/тулинг ───
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Jupyter ───
+.ipynb_checkpoints/
+
+# ─── Прочее ───
+*.bak
+*.tmp
+*.orig
+*.rej
+.cache/
+node_modules/
